@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apply Inter globally to match tailwind.config.js */
+html { font-family: Inter, system-ui, sans-serif; }
